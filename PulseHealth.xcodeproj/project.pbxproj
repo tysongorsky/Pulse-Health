@@ -1,0 +1,733 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000001 /* App/PulseHealthApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001 /* App/PulseHealthApp.swift */; };
+		A00000000000000000000002 /* Models/FoodEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000002 /* Models/FoodEntry.swift */; };
+		A00000000000000000000003 /* Data/FoodCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000003 /* Data/FoodCatalog.swift */; };
+		A00000000000000000000004 /* Services/HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000004 /* Services/HealthKitManager.swift */; };
+		A00000000000000000000005 /* Views/RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000005 /* Views/RootTabView.swift */; };
+		A00000000000000000000006 /* Views/TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000006 /* Views/TodayView.swift */; };
+		A00000000000000000000007 /* Views/FoodDiaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000007 /* Views/FoodDiaryView.swift */; };
+		A00000000000000000000008 /* Views/HealthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000008 /* Views/HealthView.swift */; };
+		A00000000000000000000010 /* PulseHealthWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000013 /* PulseHealthWatchApp.swift */; };
+		A00000000000000000000011 /* HealthKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B00000000000000000000009 /* HealthKit.framework */; };
+		A00000000000000000000012 /* PulseHealth Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = B00000000000000000000014 /* PulseHealth Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A00000000000000000000013 /* Services/HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000004 /* Services/HealthKitManager.swift */; };
+		A00000000000000000000014 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000017 /* Assets.xcassets */; };
+		A00000000000000000000016 /* Views/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000018 /* Views/SettingsView.swift */; };
+		A00000000000000000000017 /* Views/HealthMetricDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000019 /* Views/HealthMetricDetailView.swift */; };
+		A00000000000000000000018 /* Views/SleepDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000020 /* Views/SleepDetailView.swift */; };
+		A00000000000000000000019 /* Models/SavedFood.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000021 /* Models/SavedFood.swift */; };
+		A00000000000000000000020 /* WatchAssets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000022 /* WatchAssets.xcassets */; };
+		A00000000000000000000021 /* Services/OuraManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000023 /* Services/OuraManager.swift */; };
+		A00000000000000000000022 /* Models/MealPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000024 /* Models/MealPlan.swift */; };
+		A00000000000000000000023 /* Services/SupabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000025 /* Services/SupabaseManager.swift */; };
+		A00000000000000000000024 /* Views/MealPlanningView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000026 /* Views/MealPlanningView.swift */; };
+		A00000000000000000000025 /* Services/SubscriptionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000027 /* Services/SubscriptionManager.swift */; };
+		A00000000000000000000026 /* Views/AccountAccessViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000028 /* Views/AccountAccessViews.swift */; };
+		A00000000000000000000027 /* Views/AIWeekPlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000029 /* Views/AIWeekPlannerView.swift */; };
+		BB0524BD30E1925D00A2FA86 /* FirebaseAILogic in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524BC30E1925D00A2FA86 /* FirebaseAILogic */; };
+		BB0524BF30E1925D00A2FA86 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524BE30E1925D00A2FA86 /* FirebaseAnalytics */; };
+		BB0524C130E1925D00A2FA86 /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524C030E1925D00A2FA86 /* FirebaseAnalyticsCore */; };
+		BB0524C330E1925D00A2FA86 /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524C230E1925D00A2FA86 /* FirebaseAnalyticsIdentitySupport */; };
+		BB0524C530E1925D00A2FA86 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524C430E1925D00A2FA86 /* FirebaseAppCheck */; };
+		BB0524C730E1925D00A2FA86 /* FirebaseAppDistribution-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524C630E1925D00A2FA86 /* FirebaseAppDistribution-Beta */; };
+		BB0524C930E1925D00A2FA86 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524C830E1925D00A2FA86 /* FirebaseAuth */; };
+		BB0524CB30E1925D00A2FA86 /* FirebaseAuthCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524CA30E1925D00A2FA86 /* FirebaseAuthCombine-Community */; };
+		BB0524CD30E1925D00A2FA86 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524CC30E1925D00A2FA86 /* FirebaseCore */; };
+		BB0524CF30E1925D00A2FA86 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524CE30E1925D00A2FA86 /* FirebaseCrashlytics */; };
+		BB0524D130E1925D00A2FA86 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524D030E1925D00A2FA86 /* FirebaseDatabase */; };
+		BB0524D330E1925D00A2FA86 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524D230E1925D00A2FA86 /* FirebaseFirestore */; };
+		BB0524D530E1925D00A2FA86 /* FirebaseFirestoreCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524D430E1925D00A2FA86 /* FirebaseFirestoreCombine-Community */; };
+		BB0524D730E1925D00A2FA86 /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524D630E1925D00A2FA86 /* FirebaseFunctions */; };
+		BB0524D930E1925D00A2FA86 /* FirebaseFunctionsCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524D830E1925D00A2FA86 /* FirebaseFunctionsCombine-Community */; };
+		BB0524DB30E1925D00A2FA86 /* FirebaseInAppMessaging-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524DA30E1925D00A2FA86 /* FirebaseInAppMessaging-Beta */; };
+		BB0524DD30E1925D00A2FA86 /* FirebaseInstallations in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524DC30E1925D00A2FA86 /* FirebaseInstallations */; };
+		BB0524DF30E1925D00A2FA86 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524DE30E1925D00A2FA86 /* FirebaseMessaging */; };
+		BB0524E130E1925D00A2FA86 /* FirebasePerformance in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524E030E1925D00A2FA86 /* FirebasePerformance */; };
+		BB0524E330E1925D00A2FA86 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524E230E1925D00A2FA86 /* FirebaseRemoteConfig */; };
+		BB0524E530E1925D00A2FA86 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524E430E1925D00A2FA86 /* FirebaseStorage */; };
+		BB0524E730E1925D00A2FA86 /* FirebaseStorageCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = BB0524E630E1925D00A2FA86 /* FirebaseStorageCombine-Community */; };
+		BB1C89B430DB15DF00A533B5 /* HealthKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B00000000000000000000009 /* HealthKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		110000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E00000000000000000000002 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E00000000000000000000003;
+			remoteInfo = "PulseHealth Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C00000000000000000000007 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				A00000000000000000000012 /* PulseHealth Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B00000000000000000000001 /* App/PulseHealthApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/PulseHealthApp.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000002 /* Models/FoodEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/FoodEntry.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000003 /* Data/FoodCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Data/FoodCatalog.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000004 /* Services/HealthKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/HealthKitManager.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000005 /* Views/RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/RootTabView.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000006 /* Views/TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/TodayView.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000007 /* Views/FoodDiaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/FoodDiaryView.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000008 /* Views/HealthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/HealthView.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000009 /* HealthKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKit.framework; path = System/Library/Frameworks/HealthKit.framework; sourceTree = SDKROOT; };
+		B00000000000000000000010 /* Resources/Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Resources/Info.plist; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000011 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000012 /* PulseHealth.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PulseHealth.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000013 /* PulseHealthWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulseHealthWatchApp.swift; sourceTree = "<group>"; };
+		B00000000000000000000014 /* PulseHealth Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "PulseHealth Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000015 /* App/PulseHealth.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App/PulseHealth.entitlements; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000016 /* PulseHealthWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PulseHealthWatch.entitlements; sourceTree = "<group>"; };
+		B00000000000000000000017 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000018 /* Views/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/SettingsView.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000019 /* Views/HealthMetricDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/HealthMetricDetailView.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000020 /* Views/SleepDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/SleepDetailView.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000021 /* Models/SavedFood.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/SavedFood.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000022 /* WatchAssets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = WatchAssets.xcassets; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000023 /* Services/OuraManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/OuraManager.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000024 /* Models/MealPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/MealPlan.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000025 /* Services/SupabaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/SupabaseManager.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000026 /* Views/MealPlanningView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/MealPlanningView.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000027 /* Services/SubscriptionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/SubscriptionManager.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000028 /* Views/AccountAccessViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/AccountAccessViews.swift; sourceTree = SOURCE_ROOT; };
+		B00000000000000000000029 /* Views/AIWeekPlannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/AIWeekPlannerView.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C00000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB0524C730E1925D00A2FA86 /* FirebaseAppDistribution-Beta in Frameworks */,
+				BB0524D330E1925D00A2FA86 /* FirebaseFirestore in Frameworks */,
+				BB0524E130E1925D00A2FA86 /* FirebasePerformance in Frameworks */,
+				BB0524E730E1925D00A2FA86 /* FirebaseStorageCombine-Community in Frameworks */,
+				BB0524E330E1925D00A2FA86 /* FirebaseRemoteConfig in Frameworks */,
+				BB0524CB30E1925D00A2FA86 /* FirebaseAuthCombine-Community in Frameworks */,
+				BB0524DD30E1925D00A2FA86 /* FirebaseInstallations in Frameworks */,
+				BB0524BD30E1925D00A2FA86 /* FirebaseAILogic in Frameworks */,
+				BB0524C330E1925D00A2FA86 /* FirebaseAnalyticsIdentitySupport in Frameworks */,
+				BB0524DB30E1925D00A2FA86 /* FirebaseInAppMessaging-Beta in Frameworks */,
+				BB1C89B430DB15DF00A533B5 /* HealthKit.framework in Frameworks */,
+				BB0524DF30E1925D00A2FA86 /* FirebaseMessaging in Frameworks */,
+				BB0524CF30E1925D00A2FA86 /* FirebaseCrashlytics in Frameworks */,
+				BB0524D930E1925D00A2FA86 /* FirebaseFunctionsCombine-Community in Frameworks */,
+				BB0524D130E1925D00A2FA86 /* FirebaseDatabase in Frameworks */,
+				BB0524BF30E1925D00A2FA86 /* FirebaseAnalytics in Frameworks */,
+				BB0524CD30E1925D00A2FA86 /* FirebaseCore in Frameworks */,
+				BB0524C530E1925D00A2FA86 /* FirebaseAppCheck in Frameworks */,
+				BB0524C130E1925D00A2FA86 /* FirebaseAnalyticsCore in Frameworks */,
+				BB0524D730E1925D00A2FA86 /* FirebaseFunctions in Frameworks */,
+				BB0524E530E1925D00A2FA86 /* FirebaseStorage in Frameworks */,
+				BB0524C930E1925D00A2FA86 /* FirebaseAuth in Frameworks */,
+				BB0524D530E1925D00A2FA86 /* FirebaseFirestoreCombine-Community in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C00000000000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000011 /* HealthKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000001 /* App/PulseHealthApp.swift */,
+				B00000000000000000000015 /* App/PulseHealth.entitlements */,
+				B00000000000000000000002 /* Models/FoodEntry.swift */,
+				B00000000000000000000021 /* Models/SavedFood.swift */,
+				B00000000000000000000003 /* Data/FoodCatalog.swift */,
+				B00000000000000000000004 /* Services/HealthKitManager.swift */,
+				B00000000000000000000023 /* Services/OuraManager.swift */,
+				B00000000000000000000024 /* Models/MealPlan.swift */,
+				B00000000000000000000025 /* Services/SupabaseManager.swift */,
+				B00000000000000000000026 /* Views/MealPlanningView.swift */,
+				B00000000000000000000027 /* Services/SubscriptionManager.swift */,
+				B00000000000000000000028 /* Views/AccountAccessViews.swift */,
+				B00000000000000000000029 /* Views/AIWeekPlannerView.swift */,
+				B00000000000000000000005 /* Views/RootTabView.swift */,
+				B00000000000000000000006 /* Views/TodayView.swift */,
+				B00000000000000000000007 /* Views/FoodDiaryView.swift */,
+				B00000000000000000000008 /* Views/HealthView.swift */,
+				B00000000000000000000018 /* Views/SettingsView.swift */,
+				B00000000000000000000019 /* Views/HealthMetricDetailView.swift */,
+				B00000000000000000000020 /* Views/SleepDetailView.swift */,
+				B00000000000000000000009 /* HealthKit.framework */,
+				B00000000000000000000010 /* Resources/Info.plist */,
+				B00000000000000000000011 /* README.md */,
+				B00000000000000000000017 /* Assets.xcassets */,
+				B00000000000000000000022 /* WatchAssets.xcassets */,
+				D00000000000000000000003 /* WatchApp */,
+				D00000000000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D00000000000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000012 /* PulseHealth.app */,
+				B00000000000000000000014 /* PulseHealth Watch App.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D00000000000000000000003 /* WatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000013 /* PulseHealthWatchApp.swift */,
+				B00000000000000000000016 /* PulseHealthWatch.entitlements */,
+			);
+			path = WatchApp;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E00000000000000000000001 /* PulseHealth */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F00000000000000000000002 /* Build configuration list for PBXNativeTarget "PulseHealth" */;
+			buildPhases = (
+				C00000000000000000000002 /* Sources */,
+				C00000000000000000000001 /* Frameworks */,
+				C00000000000000000000003 /* Resources */,
+				C00000000000000000000007 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				110000000000000000000002 /* PBXTargetDependency */,
+			);
+			name = PulseHealth;
+			packageProductDependencies = (
+				BB0524BC30E1925D00A2FA86 /* FirebaseAILogic */,
+				BB0524BE30E1925D00A2FA86 /* FirebaseAnalytics */,
+				BB0524C030E1925D00A2FA86 /* FirebaseAnalyticsCore */,
+				BB0524C230E1925D00A2FA86 /* FirebaseAnalyticsIdentitySupport */,
+				BB0524C430E1925D00A2FA86 /* FirebaseAppCheck */,
+				BB0524C630E1925D00A2FA86 /* FirebaseAppDistribution-Beta */,
+				BB0524C830E1925D00A2FA86 /* FirebaseAuth */,
+				BB0524CA30E1925D00A2FA86 /* FirebaseAuthCombine-Community */,
+				BB0524CC30E1925D00A2FA86 /* FirebaseCore */,
+				BB0524CE30E1925D00A2FA86 /* FirebaseCrashlytics */,
+				BB0524D030E1925D00A2FA86 /* FirebaseDatabase */,
+				BB0524D230E1925D00A2FA86 /* FirebaseFirestore */,
+				BB0524D430E1925D00A2FA86 /* FirebaseFirestoreCombine-Community */,
+				BB0524D630E1925D00A2FA86 /* FirebaseFunctions */,
+				BB0524D830E1925D00A2FA86 /* FirebaseFunctionsCombine-Community */,
+				BB0524DA30E1925D00A2FA86 /* FirebaseInAppMessaging-Beta */,
+				BB0524DC30E1925D00A2FA86 /* FirebaseInstallations */,
+				BB0524DE30E1925D00A2FA86 /* FirebaseMessaging */,
+				BB0524E030E1925D00A2FA86 /* FirebasePerformance */,
+				BB0524E230E1925D00A2FA86 /* FirebaseRemoteConfig */,
+				BB0524E430E1925D00A2FA86 /* FirebaseStorage */,
+				BB0524E630E1925D00A2FA86 /* FirebaseStorageCombine-Community */,
+			);
+			productName = PulseHealth;
+			productReference = B00000000000000000000012 /* PulseHealth.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E00000000000000000000003 /* PulseHealth Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F10000000000000000000001 /* Build configuration list for PBXNativeTarget "PulseHealth Watch App" */;
+			buildPhases = (
+				C00000000000000000000006 /* Sources */,
+				C00000000000000000000004 /* Frameworks */,
+				C00000000000000000000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "PulseHealth Watch App";
+			productName = "PulseHealth Watch App";
+			productReference = B00000000000000000000014 /* PulseHealth Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E00000000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					E00000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					E00000000000000000000003 = {
+						CreatedOnToolsVersion = 27.3;
+					};
+				};
+			};
+			buildConfigurationList = F00000000000000000000001 /* Build configuration list for PBXProject "PulseHealth" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D00000000000000000000001;
+			packageReferences = (
+				BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = D00000000000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E00000000000000000000001 /* PulseHealth */,
+				E00000000000000000000003 /* PulseHealth Watch App */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C00000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000014 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C00000000000000000000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000020 /* WatchAssets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C00000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000001 /* App/PulseHealthApp.swift in Sources */,
+				A00000000000000000000002 /* Models/FoodEntry.swift in Sources */,
+				A00000000000000000000019 /* Models/SavedFood.swift in Sources */,
+				A00000000000000000000003 /* Data/FoodCatalog.swift in Sources */,
+				A00000000000000000000004 /* Services/HealthKitManager.swift in Sources */,
+				A00000000000000000000005 /* Views/RootTabView.swift in Sources */,
+				A00000000000000000000006 /* Views/TodayView.swift in Sources */,
+				A00000000000000000000007 /* Views/FoodDiaryView.swift in Sources */,
+				A00000000000000000000008 /* Views/HealthView.swift in Sources */,
+				A00000000000000000000016 /* Views/SettingsView.swift in Sources */,
+				A00000000000000000000017 /* Views/HealthMetricDetailView.swift in Sources */,
+				A00000000000000000000018 /* Views/SleepDetailView.swift in Sources */,
+				A00000000000000000000021 /* Services/OuraManager.swift in Sources */,
+				A00000000000000000000022 /* Models/MealPlan.swift in Sources */,
+				A00000000000000000000023 /* Services/SupabaseManager.swift in Sources */,
+				A00000000000000000000024 /* Views/MealPlanningView.swift in Sources */,
+				A00000000000000000000025 /* Services/SubscriptionManager.swift in Sources */,
+				A00000000000000000000026 /* Views/AccountAccessViews.swift in Sources */,
+				A00000000000000000000027 /* Views/AIWeekPlannerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C00000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000010 /* PulseHealthWatchApp.swift in Sources */,
+				A00000000000000000000013 /* Services/HealthKitManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		110000000000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E00000000000000000000003 /* PulseHealth Watch App */;
+			targetProxy = 110000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F00000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ALWAYS_USE_SEPARATE_HEADERMAPS = YES;
+				APP_BUNDLE_IDENTIFIER = ca.pulsehealth.app;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F00000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ALWAYS_USE_SEPARATE_HEADERMAPS = YES;
+				APP_BUNDLE_IDENTIFIER = ca.pulsehealth.app;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F00000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = App/PulseHealth.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2481;
+				DEVELOPMENT_TEAM = 4ML3GSF76M;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Pulse;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Pulse Health reads selected health information to show your health dashboard.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Pulse Health can add food nutrition to Apple Health when you choose to share it.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Choose a food photo to attach to a food diary entry.";
+				INFOPLIST_KEY_OURA_CLIENT_ID = "$(OURA_CLIENT_ID)";
+				INFOPLIST_KEY_SUPABASE_PUBLISHABLE_KEY = "$(SUPABASE_PUBLISHABLE_KEY)";
+				INFOPLIST_KEY_SUPABASE_URL = "$(SUPABASE_URL)";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
+				MARKETING_VERSION = 1;
+				OURA_CLIENT_ID = "";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPABASE_PUBLISHABLE_KEY = "";
+				SUPABASE_URL = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F00000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_ENTITLEMENTS = App/PulseHealth.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2481;
+				DEVELOPMENT_TEAM = 4ML3GSF76M;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Pulse;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Pulse Health reads selected health information to show your health dashboard.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Pulse Health can add food nutrition to Apple Health when you choose to share it.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Choose a food photo to attach to a food diary entry.";
+				INFOPLIST_KEY_OURA_CLIENT_ID = "$(OURA_CLIENT_ID)";
+				INFOPLIST_KEY_SUPABASE_PUBLISHABLE_KEY = "$(SUPABASE_PUBLISHABLE_KEY)";
+				INFOPLIST_KEY_SUPABASE_URL = "$(SUPABASE_URL)";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
+				MARKETING_VERSION = 1;
+				OURA_CLIENT_ID = "";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPABASE_PUBLISHABLE_KEY = "";
+				SUPABASE_URL = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F10000000000000000000002 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = WatchAppIcon;
+				CODE_SIGN_ENTITLEMENTS = WatchApp/PulseHealthWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2481;
+				DEVELOPMENT_TEAM = 4ML3GSF76M;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Pulse Health";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Pulse Health reads selected health information to show your watch dashboard.";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "$(APP_BUNDLE_IDENTIFIER)";
+				INFOPLIST_KEY_WKWatchKitApp = YES;
+				MARKETING_VERSION = 1;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_IDENTIFIER).watchkitapp";
+				PRODUCT_NAME = "PulseHealth Watch App";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		F10000000000000000000003 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = WatchAppIcon;
+				CODE_SIGN_ENTITLEMENTS = WatchApp/PulseHealthWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2481;
+				DEVELOPMENT_TEAM = 4ML3GSF76M;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Pulse Health";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Pulse Health reads selected health information to show your watch dashboard.";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "$(APP_BUNDLE_IDENTIFIER)";
+				INFOPLIST_KEY_WKWatchKitApp = YES;
+				MARKETING_VERSION = 1;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_IDENTIFIER).watchkitapp";
+				PRODUCT_NAME = "PulseHealth Watch App";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F00000000000000000000001 /* Build configuration list for PBXProject "PulseHealth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000003 /* Debug */,
+				F00000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F00000000000000000000002 /* Build configuration list for PBXNativeTarget "PulseHealth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F00000000000000000000005 /* Debug */,
+				F00000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F10000000000000000000001 /* Build configuration list for PBXNativeTarget "PulseHealth Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F10000000000000000000002 /* Debug */,
+				F10000000000000000000003 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BB0524BC30E1925D00A2FA86 /* FirebaseAILogic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAILogic;
+		};
+		BB0524BE30E1925D00A2FA86 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		BB0524C030E1925D00A2FA86 /* FirebaseAnalyticsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsCore;
+		};
+		BB0524C230E1925D00A2FA86 /* FirebaseAnalyticsIdentitySupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsIdentitySupport;
+		};
+		BB0524C430E1925D00A2FA86 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		BB0524C630E1925D00A2FA86 /* FirebaseAppDistribution-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAppDistribution-Beta";
+		};
+		BB0524C830E1925D00A2FA86 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		BB0524CA30E1925D00A2FA86 /* FirebaseAuthCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAuthCombine-Community";
+		};
+		BB0524CC30E1925D00A2FA86 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		BB0524CE30E1925D00A2FA86 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		BB0524D030E1925D00A2FA86 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		BB0524D230E1925D00A2FA86 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		BB0524D430E1925D00A2FA86 /* FirebaseFirestoreCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFirestoreCombine-Community";
+		};
+		BB0524D630E1925D00A2FA86 /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+		BB0524D830E1925D00A2FA86 /* FirebaseFunctionsCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFunctionsCombine-Community";
+		};
+		BB0524DA30E1925D00A2FA86 /* FirebaseInAppMessaging-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseInAppMessaging-Beta";
+		};
+		BB0524DC30E1925D00A2FA86 /* FirebaseInstallations */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseInstallations;
+		};
+		BB0524DE30E1925D00A2FA86 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		BB0524E030E1925D00A2FA86 /* FirebasePerformance */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebasePerformance;
+		};
+		BB0524E230E1925D00A2FA86 /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+		BB0524E430E1925D00A2FA86 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		BB0524E630E1925D00A2FA86 /* FirebaseStorageCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB0524BB30E1925D00A2FA86 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseStorageCombine-Community";
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E00000000000000000000002 /* Project object */;
+}
